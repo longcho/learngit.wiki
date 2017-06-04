@@ -1,1 +1,1 @@
-all of sidebar
+欢迎来到WIKI
